@@ -890,6 +890,7 @@ const authMiddleware = async (c: any, next: any) => {
 };
 
 app.use("/rpc", authMiddleware);
+app.use("/mcp", authMiddleware);
 
 // JSON-RPC endpoint
 app.post("/rpc", async (c) => {

@@ -10,7 +10,7 @@
     "db:migrate": "wrangler d1 execute ember-light --remote --file=./migrations/0001_initial.sql"
   },
   "dependencies": {
-    "hono": "^4.0.0"
+    "hono": "4.13.26"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20240512.0",
